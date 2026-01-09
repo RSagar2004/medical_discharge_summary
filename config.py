@@ -22,7 +22,7 @@ PATIENTS_COLLECTION = "test_patients"
 GROQ_MODEL_ID = "llama-3.1-8b-instant"
 GROQ_MAX_TOKENS = 1500
 GROQ_TEMPERATURE = 0.3
-GROQ_API_KEY = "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"
+GROQ_API_KEY = ""
 
 # --- Local AI Configuration (Ollama Fallback) ---
 BIO_CLINICALBERT_MODEL = "emilyalsentzer/Bio_ClinicalBERT"
